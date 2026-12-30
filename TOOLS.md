@@ -1,6 +1,8 @@
 # Tools
 
-Every tool a workspace key can use, as of 30 December 2026. The [manual](https://research.underheard.ai/docs/mcp) has the current list. Tools marked **edit** need a key with **Can edit**.
+Every tool, as of 30 December 2026: first what a workspace key can use, then what you get by signing in. The [manual](https://research.underheard.ai/docs/mcp) has the current list. Tools marked **edit** need a key with **Can edit**.
+
+## With an API key
 
 | Tool | What it does | Access |
 | --- | --- | --- |
@@ -110,3 +112,54 @@ Every tool a workspace key can use, as of 30 December 2026. The [manual](https:/
 | `research_get_workspace_standards` | Read workspace consent and privacy defaults | read |
 | `research_update_workspace_standards` | Update workspace consent and privacy defaults | edit |
 | `research_get_credit_wallet` | Read Research credit balance | read |
+
+## When you sign in
+
+Edit tools are there when you choose **Read and edit**.
+
+| Tool | What it does | Access |
+| --- | --- | --- |
+| `get_connection` | Connected workspace | read |
+| `list_studies` | List studies | read |
+| `get_study` | Get a study | read |
+| `list_questions` | List a study's questions | read |
+| `get_question_results` | Get one question's results | read |
+| `compare_groups` | Compare groups on a question | read |
+| `search_quotes` | Search what people said | read |
+| `list_themes` | List themes | read |
+| `list_responses` | List responses | read |
+| `get_response` | Get one response | read |
+| `get_report` | Read the written report | read |
+| `get_fieldwork_progress` | Get fieldwork progress | read |
+| `list_guide_versions` | List guide versions | read |
+| `list_audiences` | List audiences | read |
+| `list_audience_snapshots` | List audience snapshots | read |
+| `list_audience_sources` | List audience sources | read |
+| `list_recruitment_plans` | List recruitment plans | read |
+| `list_diary_fieldwork` | Diary progress and due links | read |
+| `get_survey_link_settings` | Read survey link settings | read |
+| `get_over_time` | Read a tracker over time | read |
+| `list_written_report_versions` | List written report versions | read |
+| `list_presentation_exports` | List a written report's presentation exports | read |
+| `list_coding_runs` | List interview Coding runs | read |
+| `get_coding_run` | Read a Coding run's status and structure | read |
+| `export_links` | Download links for a study | read |
+| `get_workspace_guidelines` | Read workspace AI guidelines | read |
+| `get_workspace_standards` | Read workspace consent and privacy defaults | read |
+| `get_credit_wallet` | Read Research credit balance | read |
+| `list_workspace_members` | List workspace members | read |
+| `create_study` | Create a study | edit |
+| `update_brief` | Change a study's brief | edit |
+| `edit_guide` | Edit the guide | edit |
+| `rewrite_guide` | Write the guide again | edit |
+| `write_report` | Write the report | edit |
+| `import_structured_guide` | Import a structured JSON discussion guide | edit |
+| `duplicate_study` | Duplicate a study as a new draft | edit |
+| `create_study_wave` | Create the next tracker wave | edit |
+| `rename_study` | Rename study | edit |
+| `set_study_archived` | Archive or restore study | edit |
+| `pause_survey_link` | Pause the survey entry link | edit |
+| `add_own_interviews` | Add own-people interviews | edit |
+| `reopen_fieldwork` | Reopen fieldwork | edit |
+| `update_workspace_guidelines` | Update workspace AI guidelines | edit |
+| `update_workspace_standards` | Update workspace consent and privacy defaults | edit |

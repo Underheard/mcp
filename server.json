@@ -3,9 +3,12 @@
   "name": "ai.underheard/research",
   "title": "Underheard Research",
   "description": "Set up AI-moderated interview studies, follow fieldwork and read results and reports.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://research.underheard.ai/docs/mcp",
-  "repository": { "url": "https://github.com/Underheard/mcp", "source": "github" },
+  "repository": {
+    "url": "https://github.com/Underheard/mcp",
+    "source": "github"
+  },
   "remotes": [
     {
       "type": "streamable-http",
@@ -13,8 +16,8 @@
       "headers": [
         {
           "name": "Authorization",
-          "description": "Bearer followed by an Underheard Research API key, made in Settings under API",
-          "isRequired": true,
+          "description": "Optional. Sign in when your app asks, or send Bearer followed by an Underheard Research API key, made in Settings under API",
+          "isRequired": false,
           "isSecret": true
         }
       ]
