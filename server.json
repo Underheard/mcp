@@ -3,8 +3,8 @@
   "name": "ai.underheard/research",
   "title": "Underheard Research",
   "description": "Set up AI-moderated interview studies, follow fieldwork and read results and reports.",
-  "version": "1.0.1",
-  "websiteUrl": "https://research.underheard.ai/docs/mcp",
+  "version": "1.0.2",
+  "websiteUrl": "https://underheard.ai/research",
   "repository": {
     "url": "https://github.com/Underheard/mcp",
     "source": "github"
