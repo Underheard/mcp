@@ -49,9 +49,27 @@ codex mcp add underheard-research --url https://research.underheard.ai/api/resea
 codex mcp login underheard-research
 ```
 
+### Cursor
+
+In `~/.cursor/mcp.json`, then press **Connect** next to the server in Cursor's MCP settings:
+
+```json
+{
+  "mcpServers": {
+    "underheard-research": { "url": "https://research.underheard.ai/api/research/mcp" }
+  }
+}
+```
+
+### VS Code
+
+Run **MCP: Add Server** from the Command Palette, choose **HTTP**, and paste the server URL. VS Code opens the sign-in when it connects.
+
 ### Other assistants
 
-Cursor, VS Code, Gemini CLI and automations connect with an API key, below.
+Any assistant that can sign in to a remote MCP server works with the same URL. If yours cannot, or for an automation, use an API key.
+
+Before you press **Connect**, check the name on the page. An app we do not know is shown by its web address. Continue only if you started the connection yourself.
 
 ## Connect with an API key
 
