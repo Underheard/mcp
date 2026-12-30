@@ -24,6 +24,12 @@ This is a hosted, remote server. There is nothing to install or run. This reposi
 2. Press **Connect** and sign in to [Underheard Research](https://research.underheard.ai), or create an account first.
 3. Choose the workspace, and **Read** or **Read and edit**.
 
+Or install in one click, then sign in when the app asks:
+
+[![Add to Cursor](https://cursor.com/deeplink/mcp-install-dark.svg)](https://cursor.com/en/install-mcp?name=underheard-research&config=eyJ1cmwiOiJodHRwczovL3Jlc2VhcmNoLnVuZGVyaGVhcmQuYWkvYXBpL3Jlc2VhcmNoL21jcCJ9)
+[![Install in VS Code](https://img.shields.io/badge/VS_Code-Install_server-0098FF?logo=visualstudiocode&logoColor=white)](https://insiders.vscode.dev/redirect/mcp/install?name=underheard-research&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fresearch.underheard.ai%2Fapi%2Fresearch%2Fmcp%22%7D)
+[![Add to Kiro](https://kiro.dev/images/add-to-kiro.svg)](https://kiro.dev/launch/mcp/add?name=underheard-research&config=%7B%22url%22%3A%22https%3A%2F%2Fresearch.underheard.ai%2Fapi%2Fresearch%2Fmcp%22%2C%22disabled%22%3Afalse%2C%22autoApprove%22%3A%5B%5D%7D)
+
 There is no key to copy. You can remove the connection at any time in **Settings**, **API**.
 
 ### Claude (web and desktop)
