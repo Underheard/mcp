@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "underheard-research": {
+      "type": "http",
+      "url": "https://research.underheard.ai/api/research/mcp",
+      "headers": { "Authorization": "Bearer ${UNDERHEARD_API_KEY}" }
+    }
+  }
+}

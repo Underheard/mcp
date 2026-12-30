@@ -1,0 +1,23 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ai.underheard/research",
+  "title": "Underheard Research",
+  "description": "Set up AI-moderated interview studies, follow fieldwork and read results and reports.",
+  "version": "1.0.0",
+  "websiteUrl": "https://research.underheard.ai/docs/mcp",
+  "repository": { "url": "https://github.com/Underheard/mcp", "source": "github" },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://research.underheard.ai/api/research/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer followed by an Underheard Research API key, made in Settings under API",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
